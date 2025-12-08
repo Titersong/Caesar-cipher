@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Шифр Цезаря</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Шифр Цезаря</h1>
+
+    <label>Введіть текст:</label>
+    <textarea id="inputText" placeholder="Ваш текст"></textarea>
+
+    <label>Введіть ключ (зсув):</label>
+    <input type="number" id="shift" value="3">
+
+    <div class="buttons">
+        <button onclick="encode()">Кодувати</button>
+        <button onclick="decode()">Декодувати</button>
+    </div>
+
+    <label>Результат:</label>
+    <textarea id="outputText" readonly></textarea>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
